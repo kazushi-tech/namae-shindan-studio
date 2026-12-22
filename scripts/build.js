@@ -359,6 +359,7 @@ function copyStaticAssets() {
     'tool',
     'manifest.json',
     'robots.txt',
+    'ads.txt',
     'sitemap.xml',
     'sw.js',
     'site.config.json',

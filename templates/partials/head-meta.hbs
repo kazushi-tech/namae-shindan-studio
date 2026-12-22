@@ -70,6 +70,10 @@
   {{/unless}}
   {{/if}}
 
+  {{#if site.analytics.adsense.client}}
+  {{!-- AdSense のサイト所有権の確認用。広告は adsense.enabled を true にするまで出さない --}}
+  <meta name="google-adsense-account" content="{{site.analytics.adsense.client}}">
+  {{/if}}
   {{#if site.analytics.adsense.enabled}}
   <!-- Google AdSense -->
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{site.analytics.adsense.client}}" crossorigin="anonymous"></script>

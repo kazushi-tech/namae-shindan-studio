@@ -44,7 +44,7 @@
       "enabled": true
     },
     "adsense": {
-      "client": null,
+      "client": "ca-pub-2387338592902991",
       "enabled": false
     }
   },

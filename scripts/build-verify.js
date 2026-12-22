@@ -300,7 +300,7 @@ function checkInternalLinks() {
 }
 
 function checkStaticAssets() {
-  const items = ['css', 'js', 'assets', 'data', 'tool', 'manifest.json', 'robots.txt', 'sitemap.xml', 'sw.js', 'site.config.json'];
+  const items = ['css', 'js', 'assets', 'data', 'tool', 'manifest.json', 'robots.txt', 'ads.txt', 'sitemap.xml', 'sw.js', 'site.config.json'];
   for (const item of items) {
     const p = path.join(DIST, item);
     if (!fs.existsSync(p)) {
